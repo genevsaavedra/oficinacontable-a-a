@@ -31,7 +31,7 @@ jobs:
 
       - name: Compilar con Vite
         run: npm run build
-
+ 
       - name: Subir carpeta dist
         uses: actions/upload-pages-artifact@v3
         with:
