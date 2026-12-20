@@ -53,5 +53,5 @@ export default function Admin() {
         {activa === 'seguridad' && <AdminSecurity />}
       </main>
     </>
-  )
+  ) 
 }
