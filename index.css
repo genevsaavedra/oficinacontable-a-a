@@ -32,7 +32,7 @@
 :root[data-theme="dark"] .on-dark { display: block !important; }
 
 /* ===== Base ===== */
-* { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--tx); font: 400 16px/1.6 Inter, system-ui, sans-serif; }
 h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; line-height: 1.1; margin: 0; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); }
