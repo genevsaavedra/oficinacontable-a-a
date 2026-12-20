@@ -1,3 +1,4 @@
+import AdminFiles from './admin/AdminFiles'
 import { useState } from 'react'
 import Logo from '../components/Logo'
 import ThemeToggle from '../components/ThemeToggle'
@@ -10,6 +11,7 @@ import AdminActivity from './admin/AdminActivity'
 import AdminSecurity from './admin/AdminSecurity'
 
 const PESTANAS = [
+  ['archivos', 'Archivos'],
   ['clientes', 'Clientes'],
   ['documentos', 'Documentos'],
   ['historial', 'Historial de descargas'],
@@ -42,6 +44,7 @@ export default function Admin() {
             </button>
           ))}
         </nav>
+        {activa === 'archivos' && <AdminFiles />}
         {activa === 'clientes' && <AdminClients />}
         {activa === 'documentos' && <AdminDocuments />}
         {activa === 'historial' && <AdminDownloads />}
