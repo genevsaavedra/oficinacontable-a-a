@@ -9,7 +9,7 @@ import AdminDownloads from './admin/AdminDownloads'
 import AdminImport from './admin/AdminImport'
 import AdminActivity from './admin/AdminActivity'
 import AdminSecurity from './admin/AdminSecurity'
-
+ 
 const PESTANAS = [
   ['archivos', 'Archivos'],
   ['clientes', 'Clientes'],
